@@ -1,5 +1,9 @@
 # Golang API Presentation Demo
 
+> **Status:** Finished talk demo.
+>
+> **Family:** Talks and demos
+
 This Golang API presentation demo showcases a simple RESTful API built using the Gorilla Mux router. The API provides three endpoints for health checking, retrieving data, and posting data.
 
 ## Getting Started
